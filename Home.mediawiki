@@ -1,0 +1,16 @@
+[[File:Skovi.gif|thumb|Great historical work]]
+
+= Welcome to Babylon =
+
+[[Library of Babylon:About|About Library of Babylon]]
+
+[https://cs.wiktionary.org/wiki/Wikipedia Our Inspiration]
+
+=Statistics=
+{{StatWidget}}
+
+=Available pages=
+{{Special:PrefixIndex/}}
+
+=Available templates=
+{{Special:PrefixIndex/Template:}}
